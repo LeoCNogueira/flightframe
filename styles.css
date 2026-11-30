@@ -349,14 +349,15 @@ body::before {
 .format-shots figure { margin: 0; }
 @media (max-width: 900px) { .format-grid, .format-shots { grid-template-columns: 1fr; } }
 
-/* App family: three apps, one per moment of the work */
+/* App family: four apps, one per moment of the work */
 .family { background: var(--white); }
-.family-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; list-style: none; margin: 0; padding: 0; }
-.family-app { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius-window); padding: 30px; background: var(--paper); }
+.family-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; list-style: none; margin: 0; padding: 0; }
+.family-app { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius-window); padding: 26px; background: var(--paper); }
 .family-app.here { background: var(--white); border-color: var(--sky); box-shadow: inset 0 0 0 1px var(--sky); }
 .family-when { font: 600 .9rem/1.2 var(--text); letter-spacing: .08em; text-transform: uppercase; color: var(--sky); }
 .family-app header { display: flex; gap: 16px; align-items: center; margin-top: 16px; }
 .family-app img { width: 64px; height: 64px; border-radius: 15px; flex: none; }
+.family-app img.ios { width: 54px; height: 54px; margin: 5px; border-radius: 22%; }
 .family-app h3 { font-size: 1.7rem; line-height: 1.1; }
 .family-app > p { margin-top: 16px; }
 .family-app ul { margin: 16px 0 24px; padding-left: 1.1em; color: var(--mist); flex: 1; }
@@ -365,7 +366,8 @@ body::before {
 .family-link { margin-top: 6px; font-weight: 600; }
 .family-here { align-self: flex-start; padding: 2px 12px; border-radius: 999px; background: var(--sky); color: #fff; font-weight: 600; font-size: .95rem; }
 .family-rules { margin-top: 40px; color: var(--mist); max-width: 70ch; }
-@media (max-width: 900px) { .family-grid { grid-template-columns: 1fr; } }
+@media (max-width: 1180px) { .family-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 700px) { .family-grid { grid-template-columns: 1fr; } }
 
 /* Final CTA */
 .final { background: var(--sky); color: #fff; text-align: center; }
