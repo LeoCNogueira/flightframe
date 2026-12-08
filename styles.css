@@ -364,6 +364,10 @@ body::before {
 .family-app li { margin-top: 6px; }
 .family-status { font-size: .98rem; color: var(--mist); }
 .family-link { margin-top: 6px; font-weight: 600; }
+.family-stores { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.family-stores a { line-height: 0; }
+.family-stores img { height: 36px; width: auto; }
+.site-footer .footer-legal { flex-basis: 100%; font-size: .82rem; }
 .family-here { align-self: flex-start; padding: 2px 12px; border-radius: 999px; background: var(--sky); color: #fff; font-weight: 600; font-size: .95rem; }
 .family-rules { margin-top: 40px; color: var(--mist); max-width: 70ch; }
 @media (max-width: 1180px) { .family-grid { grid-template-columns: repeat(2, 1fr); } }
