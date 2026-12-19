@@ -5,7 +5,7 @@ Fonte única dos textos da seção "família de apps" nos sites do **FlightFrame
 site, mude aqui primeiro e depois nos três. O site principal da Raven (`apps.ravendronevideos.com.br`, repositório
 `raven-apps`) tem textos próprios, mais longos, mas segue a mesma ordem dos quatro apps.
 
-- **Última mudança:** 11/12/2026, Photo Backup Guardian 1.5 aprovado pela Apple: registros de voo da DJI (`DJIFlightRecord_*.txt`, copiados do celular ou do controle para os originais) protegidos como as fotos em todos os planos, lidos só pelo nome; no Pro, o bloco "Voos e registros" mostra quais voos têm o registro protegido; e o aviso claro quando a cópia que falta está num disco fora de linha desconectado. A seção da família não muda.
+- **Última mudança:** 19/12/2026, Acervo Organizer 3.2.0 publicado: palavras-chave para o Lightroom (Vision no Mac e local pelo GPS, sem rede), gravadas no XMP e dentro dos JPG. Só muda a situação na tabela; a seção da família não muda. Antes: 11/12/2026, Photo Backup Guardian 1.5 aprovado pela Apple: registros de voo da DJI (`DJIFlightRecord_*.txt`, copiados do celular ou do controle para os originais) protegidos como as fotos em todos os planos, lidos só pelo nome; no Pro, o bloco "Voos e registros" mostra quais voos têm o registro protegido; e o aviso claro quando a cópia que falta está num disco fora de linha desconectado. A seção da família não muda.
   entra depois da aprovação da Apple: o site dele não muda durante a revisão.
 
 ## Onde fica cada site
@@ -23,7 +23,7 @@ site, mude aqui primeiro e depois nos três. O site principal da Raven (`apps.ra
 | App | Situação | Link da loja |
 |---|---|---|
 | FlightFrame Studio | Mac App Store (versão 2.4 desde dezembro de 2026) | `https://apps.apple.com/app/flightframe-studio/id6822035026` |
-| Acervo Organizer | Mac App Store (versão 3.0.1 desde 01/12/2026) | `https://apps.apple.com/app/id6821982992?mt=12` |
+| Acervo Organizer | Mac App Store (versão 3.2.0 desde 19/12/2026) | `https://apps.apple.com/app/id6821982992?mt=12` |
 | Photo Backup Guardian | Mac App Store (desde 10/11/2026; versão 1.5 desde 11/12/2026) | `https://apps.apple.com/app/id6824487886?mt=12` |
 | Drone Briefing | App Store, iPhone, iPad e Apple Watch (versão 2.2 desde 06/12/2026); Google Play, Android 8.0 ou mais novo, celular e tablet (versão 1.0 desde 03/12/2026) | `https://apps.apple.com/app/id6838916058` e `https://play.google.com/store/apps/details?id=br.com.ravendronevideos.dronebriefing&pcampaignid=web_share` |
 
