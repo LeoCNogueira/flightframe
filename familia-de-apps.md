@@ -15,7 +15,7 @@ site, mude aqui primeiro e depois nos três. O site principal da Raven (`apps.ra
 | FlightFrame Studio | `~/Developer/GitHub/flightframe` | GitHub Pages | `https://flightframe.ravendronevideos.com.br` (`/en/`) |
 | Acervo Organizer | `~/Developer/acervoorganizer-site` (repositório `acervoorganizer`) | GitHub Pages | `https://acervoorganizer.ravendronevideos.com.br` (`/en/`) |
 | Photo Backup Guardian | `~/Developer/PhotoBackupGuardian/site/` (copiado para o repositório `photobackupguardiansite`) | Cloudflare | `https://photobackupguardian.app` (português ou inglês pelo navegador, numa página só) |
-| Drone Briefing | não fica neste Mac | — | `https://dronebriefing.ravendronevideos.com.br` (não tem a seção da família) |
+| Drone Briefing | não fica neste Mac | — | `https://dronebriefing.app` (não tem a seção da família) |
 | Raven (site principal) | `~/Developer/raven-apps` | — | `https://apps.ravendronevideos.com.br` (`/en/`) |
 
 ## Situação de cada app
@@ -126,7 +126,7 @@ Link: "Conhecer o <app>" / "Meet <app>".
 - FlightFrame: `flightframe/assets/icon.png`
 - Acervo: `acervoorganizer-site/assets/icone-256.png`
 - Guardian: `PhotoBackupGuardian/site/icon.png`
-- Drone Briefing: `https://dronebriefing.ravendronevideos.com.br/assets/icon-256.png`
+- Drone Briefing: `https://dronebriefing.app/assets/icon-256.png`
 
 ### Selos das lojas do Drone Briefing
 
